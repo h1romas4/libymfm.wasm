@@ -1,4 +1,8 @@
-[!NOTE]
+# libymfm.wasm
+
+![](https://github.com/h1romas4/libymfm.wasm/workflows/Build/badge.svg)
+
+> [!NOTE]
 > This repository is archived.
 > 
 > libymfm.wasm was an early experiment (2021) in running the
@@ -16,10 +20,6 @@ on an atomic AudioWorklet:
 >   wasm32-unknown-unknown sysroot) — https://github.com/h1romas4/ymfm-sys
 >   
 > Please use those instead. This repository is kept for reference only and will not receive updates.
-
-# libymfm.wasm
-
-![](https://github.com/h1romas4/libymfm.wasm/workflows/Build/badge.svg)
 
 This repository is an experimental WebAssembly build of the [ymfm](https://github.com/aaronsgiles/ymfm) Yamaha FM sound cores library.
 
