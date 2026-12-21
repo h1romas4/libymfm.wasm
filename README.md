@@ -1,7 +1,5 @@
 # libymfm.wasm
 
-![](https://github.com/h1romas4/libymfm.wasm/workflows/Build/badge.svg)
-
 > [!NOTE]
 > This repository is archived.
 > 
