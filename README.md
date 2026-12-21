@@ -1,3 +1,22 @@
+[!NOTE]
+> This repository is archived.
+> 
+> libymfm.wasm was an early experiment (2021) in running the
+ymfm Yamaha FM sound cores in the
+browser, built for WASI with the WASI imports bound by hand on the web side.
+> 
+> That work has since grown into chipstream, a full-spec VGM/MDX/XGM/S98
+sequencer and sound-chip library in Rust, with a browser player that runs
+on an atomic AudioWorklet:
+>
+> - chipstream — https://github.com/h1romas4/chipstream
+> - chipstream-web (browser player) — https://github.com/h1romas4/chipstream-web
+>   - Live demo: https://chipstream.netlify.app/
+> - ymfm-sys (Rust bindings to ymfm, including an atomics-enabled
+>   wasm32-unknown-unknown sysroot) — https://github.com/h1romas4/ymfm-sys
+>   
+> Please use those instead. This repository is kept for reference only and will not receive updates.
+
 # libymfm.wasm
 
 ![](https://github.com/h1romas4/libymfm.wasm/workflows/Build/badge.svg)
